@@ -40,7 +40,7 @@ function faviconForPath(path) {
     /^\/(?:[^/]+\/)?issue\/[^/]+/.test(path) ||
     /^\/[^/]+\/(?:issues|my-issues)(?:\/|$)/.test(path) ||
     /^\/[^/]+\/project\/[^/]+\/issues(?:\/|$)/.test(path) ||
-    /^\/[^/]+\/team\/[^/]+\/(?:issues|all|active|backlog|triage|cycle)(?:\/|$)/.test(path)
+    /^\/[^/]+\/team\/[^/]+\/(?:issues|all|active|backlog|triage|cycle|issue-label)(?:\/|$)/.test(path)
   ) {
     return iconsByRoute.issue;
   }
